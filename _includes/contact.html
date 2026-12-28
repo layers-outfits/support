@@ -1,0 +1,8 @@
+<section class="support">
+  <p class="eyebrow">{{ text.support.eyebrow }}</p>
+  <h1 class="title">{{ text.support.title }}</h1>
+  <p class="lead">{{ text.support.lead }}</p>
+  <a class="store-button" href="mailto:{{ site.contact_email }}?subject={{ text.support.subject | url_encode | replace: '+', '%20' }}">{{ text.support.button }}</a>
+  <p class="support__address">{{ site.contact_email }}</p>
+  <p class="support__hint">{{ text.support.hint }}</p>
+</section>
