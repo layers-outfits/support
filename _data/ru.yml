@@ -6,7 +6,6 @@ header:
   home: "/"
   menu: "Меню"
   features: "Возможности"
-  support: "Поддержка"
   premium: Premium
 support:
   eyebrow: "Поддержка"
@@ -31,4 +30,3 @@ faq:
 footer:
   privacy: "Конфиденциальность"
   privacy_path: "/privacy/#ru"
-  support: "Поддержка"
