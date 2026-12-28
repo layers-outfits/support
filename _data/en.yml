@@ -1,0 +1,34 @@
+meta:
+  title: "Layers: AI Outfit Maker Support"
+  description: "Answers to common questions about Layers and an email to reach us."
+  path: "/support/en/"
+header:
+  home: "/en/"
+  menu: "Menu"
+  features: "Features"
+  support: "Support"
+  premium: Premium
+support:
+  eyebrow: "Support"
+  title: "How can we help?"
+  lead: "Questions, bugs and ideas. Write to us or find the answer below."
+  button: "Send an email"
+  hint: "Please tell us your device model, iOS version and what happened."
+  subject: "Layers: support"
+faq:
+  title: "Questions"
+  questions:
+    - question: "How do I cancel my subscription?"
+      answer: "Open Settings on your device, tap your name, then Subscriptions. Deleting the app does not cancel it."
+    - question: "How do I restore a purchase?"
+      answer: "Open Layers, go to Settings and tap Restore Purchases."
+    - question: "How do I change the language?"
+      answer: "In Layers, open Settings and tap Language."
+    - question: "How do I delete my data?"
+      answer: "Settings → Delete All Data removes your items, outfits and photos from the device. Delete Account also deletes the account on our server. Neither cancels a subscription."
+    - question: "How do I stop sending photos to AI?"
+      answer: "Turn off Send Photos to AI in Layers Settings."
+footer:
+  privacy: "Privacy"
+  privacy_path: "/privacy/"
+  support: "Support"

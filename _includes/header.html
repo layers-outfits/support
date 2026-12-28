@@ -1,0 +1,22 @@
+<header class="header">
+  <a class="header__brand" href="{{ text.header.home }}">
+    <img class="header__icon" src="/assets/images/icon-180.png" alt="" width="40" height="40">
+    Layers
+  </a>
+  <nav class="header__nav">
+    {% include header-links.html %}
+    <span class="header__languages">
+      <a class="header__language" href="{{ site.data.ru.meta.path }}"{% if page.lang == "ru" %} aria-current="page"{% endif %}>RU</a>
+      ·
+      <a class="header__language" href="{{ site.data.en.meta.path }}"{% if page.lang == "en" %} aria-current="page"{% endif %}>EN</a>
+    </span>
+    <details class="header__menu">
+      <summary class="header__toggle" aria-label="{{ text.header.menu }}">
+        <span class="header__bars"></span>
+      </summary>
+      <div class="header__panel">
+        {% include header-links.html %}
+      </div>
+    </details>
+  </nav>
+</header>
